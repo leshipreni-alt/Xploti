@@ -445,10 +445,10 @@ $("addOffer").onclick = async () => {
         });
 
     if (error) {
-        console.error(error);
-        message("offerMsg", "Shteti nuk u shtua.");
-        return;
-    }
+    console.error("Gabimi Supabase:", error);
+    message("offerMsg", "Gabim: " + error.message);
+    return;
+}
 
     $("newCountry").value = "";
     $("newPrice").value = "";
